@@ -1,37 +1,37 @@
 {
-  "version": "0.2.1-polish",
-  "sourceCommit": "7e06a667aba4720f358b42507bd8714de82e82ac",
-  "packagedAt": "2026-11-10T03:44:25.064Z",
+  "version": "0.3.0-fireball",
+  "sourceCommit": "736f0f6ecd92efb3ed788ed06d7072e1dd607a7d",
+  "packagedAt": "2026-12-30T01:26:41.474Z",
   "files": [
     {
       "path": "index.html",
-      "bytes": 3173,
-      "sha256": "cf8b182a762d78baa5f745e92b26812e3741357e15d173759d5f27aac810c685"
+      "bytes": 3649,
+      "sha256": "b79b02483c1faa0a2e9b89a4e259d2935dd16168e08fa6c5651f4966c12d5d83"
     },
     {
       "path": "title.png",
-      "bytes": 1452486,
-      "sha256": "4cd306aac77791b94e07c9dd5f2fa1ceaa74a95f6322c3c361693c90b4447694"
+      "bytes": 3397795,
+      "sha256": "6d89c7ef60821478286f7d98b0c03642190104671b674a27a2aa150b2912ab89"
     },
     {
       "path": "Build/Web.data",
-      "bytes": 8777189,
-      "sha256": "5e0214aeacf105dabd8b1b13e13c564718f4346a4617acf56ad7adecb552188b"
+      "bytes": 14727119,
+      "sha256": "7f1211f56e7d094bdec0e49327d19b140fee8e037a97f4630d1f0a1474518a92"
     },
     {
       "path": "Build/Web.framework.js",
-      "bytes": 406297,
-      "sha256": "34d1e35e27012009b5fdaf3d4d268532d4c37db1e087f30301ae5a38965512ab"
+      "bytes": 406630,
+      "sha256": "086288b06a974d7e97f415b4691a4e23c6c5692cb0dd2316d7121fb299e17f0c"
     },
     {
       "path": "Build/Web.loader.js",
       "bytes": 26982,
-      "sha256": "0886bf367ad3aa1c9dbce796e300becc3218bb02cea8340166ad1efe1fecec2f"
+      "sha256": "2b6c367bda199d573355192451ed0c8e372c8cf92dbae381c6d9a2bba8e15992"
     },
     {
       "path": "Build/Web.wasm",
-      "bytes": 16241033,
-      "sha256": "06139f25b4a98c8bf68a92023b37fa15c512eb6f9c4338597b02d1fa907ad00e"
+      "bytes": 16207920,
+      "sha256": "6b3a548eb9690ed9d44105adda441d2565e6d19a9992c46e974f910317cebe0e"
     }
   ]
 }
