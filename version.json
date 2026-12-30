@@ -1,12 +1,12 @@
 {
-  "version": "0.3.0-fireball",
-  "sourceCommit": "736f0f6ecd92efb3ed788ed06d7072e1dd607a7d",
-  "packagedAt": "2026-12-30T01:26:41.474Z",
+  "version": "0.3.1-3d",
+  "sourceCommit": "918f1f95b57df65920955065afa4b8b244d66174",
+  "packagedAt": "2026-12-30T11:36:16.784Z",
   "files": [
     {
       "path": "index.html",
       "bytes": 3649,
-      "sha256": "b79b02483c1faa0a2e9b89a4e259d2935dd16168e08fa6c5651f4966c12d5d83"
+      "sha256": "fb95b9584770e50f3d1b71ee951285164abb9097523e60378f9194161de2b33f"
     },
     {
       "path": "title.png",
@@ -15,23 +15,23 @@
     },
     {
       "path": "Build/Web.data",
-      "bytes": 14727119,
-      "sha256": "7f1211f56e7d094bdec0e49327d19b140fee8e037a97f4630d1f0a1474518a92"
+      "bytes": 11684956,
+      "sha256": "15c47caf00880ea76e5e698312b42882acf2374c19db588e8febd6dc17735b45"
     },
     {
       "path": "Build/Web.framework.js",
-      "bytes": 406630,
-      "sha256": "086288b06a974d7e97f415b4691a4e23c6c5692cb0dd2316d7121fb299e17f0c"
+      "bytes": 406808,
+      "sha256": "a4d83e3f59e3703f4794f743b349e2ed10fc38e01086d33ac38b237ee479e05c"
     },
     {
       "path": "Build/Web.loader.js",
       "bytes": 26982,
-      "sha256": "2b6c367bda199d573355192451ed0c8e372c8cf92dbae381c6d9a2bba8e15992"
+      "sha256": "dfaf306dd1e30e9d8e3243a7665f382e5ebb0ce6450f5338a35e0fa2db1303cc"
     },
     {
       "path": "Build/Web.wasm",
-      "bytes": 16207920,
-      "sha256": "6b3a548eb9690ed9d44105adda441d2565e6d19a9992c46e974f910317cebe0e"
+      "bytes": 16250697,
+      "sha256": "32c7f52a87410769363bc62c61e771a2dad185402470ad2a4a5b40459a118a82"
     }
   ]
 }

@@ -4,7 +4,7 @@
 html,body{margin:0;width:100%;height:100%;background:#201b16;color:#201b16;font-family:system-ui,sans-serif;overflow:hidden;overscroll-behavior:none}
 #unity-canvas{width:min(100vw,calc(100dvh * 16 / 9));height:min(100dvh,calc(100vw * 9 / 16));position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);touch-action:none;display:block}
 #loading{position:fixed;inset:0;background:#0b0d19;display:grid;place-items:center}
-#splash{position:relative;width:min(100vw,calc(100dvh * 16 / 9));aspect-ratio:16/9;background:url(title.png?v=030) center/cover}
+#splash{position:relative;width:min(100vw,calc(100dvh * 16 / 9));aspect-ratio:16/9;background:url(title.png?v=031) center/cover}
 #splash p{position:absolute;bottom:6%;width:100%;text-align:center;font-weight:900;color:#ffe687;font-size:min(3vw,4dvh)}
 progress{position:absolute;left:18%;bottom:5%;width:64%;height:2%;accent-color:#ffb411}#error{color:#fff4c4;position:absolute;bottom:0;background:#8c1512}#rotate{display:none}
 @media(orientation:portrait){#rotate{display:block;position:fixed;bottom:10%;left:14px;right:14px;text-align:center;font-size:16px;font-weight:800;background:#ffd33b;color:#201b16;border:3px solid #201b16;padding:12px;pointer-events:none}}
@@ -30,7 +30,7 @@ window.addEventListener('blur',e=>{pointer=null;window.kbEdges.length=0;edge(3,e
 for(const type of ['keydown','keyup'])window.addEventListener(type,e=>{
  if(e.code==='Space'&&!e.repeat){edge(type==='keydown'?1:2,e);if(e.target===canvas)e.preventDefault();}
 });
-script.src=buildUrl+'/Web.loader.js?v=030';
-script.onload=()=>createUnityInstance(canvas,{dataUrl:buildUrl+'/Web.data?v=030',frameworkUrl:buildUrl+'/Web.framework.js?v=030',codeUrl:buildUrl+'/Web.wasm?v=030',streamingAssetsUrl:'StreamingAssets',companyName:'Kakutou Sports Club',productName:'Kakutou Ball',productVersion:'0.3.0',matchWebGLToCanvasSize:true,devicePixelRatio:Math.min(window.devicePixelRatio||1,1.5)},p=>document.querySelector('#progress').value=p).then(instance=>{window.unityInstance=instance;document.querySelector('#loading').style.display='none';canvas.focus()}).catch(()=>document.querySelector('#error').textContent='読み込めませんでした。ブラウザーを更新して、もう一度お試しください。');
+script.src=buildUrl+'/Web.loader.js?v=031';
+script.onload=()=>createUnityInstance(canvas,{dataUrl:buildUrl+'/Web.data?v=031',frameworkUrl:buildUrl+'/Web.framework.js?v=031',codeUrl:buildUrl+'/Web.wasm?v=031',streamingAssetsUrl:'StreamingAssets',companyName:'Kakutou Sports Club',productName:'Kakutou Ball',productVersion:'0.3.1',matchWebGLToCanvasSize:true,devicePixelRatio:Math.min(window.devicePixelRatio||1,1.5)},p=>document.querySelector('#progress').value=p).then(instance=>{window.unityInstance=instance;document.querySelector('#loading').style.display='none';canvas.focus()}).catch(()=>document.querySelector('#error').textContent='読み込めませんでした。ブラウザーを更新して、もう一度お試しください。');
 script.onerror=()=>document.querySelector('#error').textContent='ゲームファイルを読み込めませんでした。通信状態を確認してください。';document.body.appendChild(script);
 </script></body></html>
